@@ -1,0 +1,15 @@
+meta {
+  name: GET_ALL
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{API_PATH}}/contacto
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

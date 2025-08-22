@@ -1,0 +1,15 @@
+meta {
+  name: GET_BY_NAME
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{API_PATH}}/contacto/name/gomez
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

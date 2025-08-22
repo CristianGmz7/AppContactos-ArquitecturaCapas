@@ -1,0 +1,23 @@
+meta {
+  name: UPDATE
+  type: http
+  seq: 5
+}
+
+put {
+  url: {{API_PATH}}/contacto/d4eca8db-60b6-41cd-9d6e-64aea21e146a
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "nombre": "Cristian Gomez",
+    "telefono": "89776674",
+    "fechaNacimiento": "2003-02-18"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

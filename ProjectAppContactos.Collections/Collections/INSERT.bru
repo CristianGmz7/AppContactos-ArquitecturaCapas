@@ -1,0 +1,23 @@
+meta {
+  name: INSERT
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{API_PATH}}/contacto
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "nombre": "Franz Gomez",
+    "telefono": "98547563",
+    "fechaNacimiento": "1996-06-17"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
